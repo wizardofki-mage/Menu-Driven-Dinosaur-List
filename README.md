@@ -29,7 +29,7 @@ Dinosaur.java contains the Dinosaur class that is used by TestDinosaur.java to c
 - It does basic exception handling by catching if a user enters something other than a number when an int was expected, and while loops and if statements check to make sure the user didn't enter a menu selection or age out of range, and gives the user another chance if they did.
 - Much of the program was just creating the logic for the menu-driven program and editing the copy and paste since much of the three operations of rename, change age, and change species are similar in many ways (except change age required additional exception handling in case the user entered something other than a number for the age).
 - Methods handle checking that the menu selection was in range, that the user doesn't make a selection for a dinosaur number out-of-bounds of the array, and allowing the user to batch rename all of the dinosaurs (by typing in their names one-by-one).
-- The changeAllDinoAges() method calls a nested method checkNewAge to make sure the dinosaur age entered was between 0 and 100.
+- The changeAllDinoAges() method calls a nested method checkNewAge() to make sure the dinosaur age entered was between 0 and 100.
 - Finally, the printDinoList displays the list of dinosaurs in a human-readable form to the user.
 - The printDinoList also checks if the name is greater than or equal to eight characters, and if it is, then one less tab space is used after names in the display on the console to try to make the columns of the table that it outputs line up neatly.
 
