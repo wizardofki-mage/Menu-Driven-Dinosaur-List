@@ -16,6 +16,7 @@ A Java program demonstrating basic class construction and an app program that ut
 * [Release date](#Release-date)
 * [Sources](#Sources)
 * [Contact](#Contact)
+* [Disclaimer](#Disclaimer)
 
 ## General info
 Dinosaur.java contains the Dinosaur class that is used by TestDinosaur.java to create an array of 10 dinosaurs to change or display their name, age, and species. It is my solution to Chapter 8 Exercise 1 in the book Learn Java with Projects by Dr. Sean Kennedy and Maaike van Putten. These programs also incorporate a little bit of Exercise 3, the first part of the chapter project, and my own thing.
@@ -37,16 +38,15 @@ Dinosaur.java contains the Dinosaur class that is used by TestDinosaur.java to c
 I wrote the source code in Notepad in Windows 11, compiled it in the Command Prompt using the javac command, and ran it using the java command.
 
 ## Setup
-To compile this .java file into Java bytecode, you can use the command line like I did or your favorite IDE of choice.
+To compile these .java files into Java bytecode, you can use the command line like I did or your favorite IDE of choice.
 
 ## Usage
-- After running the program, enter an integer between 0 and 24 corresponding to the hour of the day that you want to check to see if it's a feeding time, for which dinosaur type, and which meal of the day.
-- If the hour corresponds to a feeding time, enter the number of that particular species in the enclosures.
-- The program will output the total amount of food needed to feed all of them during that meal.
-- Enter y or Y if you want to enter another time, or any other input to quit.
+- After running the TestDinosaur.class file with the Dinosaur.class file in the same directory, a Welcome message will appear, and the first two dinosaurs that display are just a test of the first two overloaded constructors and the overridden toString() method in the Dinosaur class.
+- You can then enter 1, 2, or 3 to rename, change the age, or change the species of a dinosaur, respectively. Entering 4 will display the table of the dinosaurs with their respective names, ages, and species. Entering 5 will end the program.
+- If 1, 2, or 3 is entered from the main menu, then you can select 1 to change an attribute of one dinosaur, 2 to change that attribute for all the dinosaurs, or 3 to cancel the operation within each submenu, respectively.
 
 ## Minimum hardware requirements
-Although I developed this on a fairly recent Windows 11 PC, this program should run comfortably on any working computer with sufficient processing power, RAM, a monitor manufactured within the past 15-20 years, and an Internet connection to download the .java source file. 
+Although I developed this on a fairly recent Windows 11 PC, this program should run comfortably on any working computer with sufficient processing power, RAM, a monitor manufactured within the past 15-20 years, and an Internet connection to download the .java source files. 
 
 ## Screenshots
 ![A screen capture of the Dino Meal Planner program being ran.](DinoMealPlannerScreenCapture2.png)
@@ -70,3 +70,9 @@ This program is my solution to the Chapter 5 Project prompt in the Learn Java wi
 
 ## Contact
 Jason Ash - wizardofki@gmail.com
+
+## Disclaimer
+These programs (Dinosaur.java and TestDinosaur.java) are released under the GNU Public License 3.0. This software and source code are expressly provided "AS IS." I (Jason Ash) MAKE NO WARRANTY OF ANY KIND, EXPRESS, IMPLIED, IN FACT, OR ARISING BY OPERATION OF LAW, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, AND DATA ACCURACY. I NEITHER REPRESENT NOR WARRANT THAT THE OPERATION OF THE SOFTWARE WILL BE UNINTERRUPTED OR ERROR-FREE, OR THAT ANY DEFECTS WILL BE CORRECTED. I DO NOT WARRANT OR MAKE ANY REPRESENTATIONS REGARDING THE USE OF THE SOFTWARE OR THE RESULTS THEREOF, INCLUDING BUT NOT LIMITED TO THE CORRECTNESS, ACCURACY, RELIABILITY, OR USEFULNESS OF THE SOFTWARE.
+
+You (the person downloading, copying, compiling, and running the programs in this repository) are solely responsible for determining the appropriateness of using and distributing the software, and you assume all risks associated with its use, including but not limited to the risks and costs of program errors, compliance with applicable laws, damage to or loss of data, programs, or equipment, and the unavailability or interruption of operation. This software is not intended to be used in any situation where a failure could cause risk of injury or damage to property. I assume no responsibility whatsoever regarding the downloading, use, compiling, and running of these programs. I will not be responsible for any incidental or consequential damages arising from their use.
+
