@@ -14,6 +14,7 @@ A Java program demonstrating basic class construction and an app program that ut
 * [Room for improvement](#Room-for-improvement)
 * [Release date](#Release-date)
 * [Sources](#Sources)
+* [Acknowledgements](#Acknowledgements)
 * [Contact](#Contact)
 * [Disclaimer](#Disclaimer)
 
@@ -25,6 +26,7 @@ Dinosaur.java contains the Dinosaur class that is used by TestDinosaur.java to c
 
 ## Programming approaches
 - The Dinosaur class is a, as the textbook describes them, "boiler-plate" class with private name, age, and species attributes, three overloaded constructors, accessor and mutator methods for each attribute, and an overridden toString() method.
+- The Dinosaur class also demonstrates basic encapsulation with private attributes and public methods.
 - The TestDinosaurs.java is the app that creates an array of 10 dinosaur objects and allows the user to change one or all of the names, ages, and species for the dinosaurs in the array.
 - It does basic exception handling by catching if a user enters something other than a number when an int was expected, and while loops and if statements check to make sure the user didn't enter a menu selection or age out of range, and gives the user another chance if they did.
 - Much of the program was just creating the logic for the menu-driven program and editing the copy and paste since much of the three operations of rename, change age, and change species are similar in many ways (except change age required additional exception handling in case the user entered something other than a number for the age).
@@ -63,6 +65,9 @@ Since it satisfies and exceeds the requirements of the Chapter 8 Exercise 1 in t
 
 ## Sources
 This program is my solution to the Chapter 8 Exercise 1 prompt in the Learn Java with Projects book. It also incorporates some ideas from Exercise 3, the first part of the chapter project, and some of my own ideas.
+
+## Acknowledgements
+- My spouse came up with the names and ages (at random) for the dinosaurs, and I decided on the species.
 
 ## Contact
 Jason Ash - wizardofki@gmail.com
